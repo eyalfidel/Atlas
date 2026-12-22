@@ -58146,23 +58146,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          33.5225,
-          44.605
-        ]
-      },
-      "properties": {
-        "name": "סבסטופול",
-        "ISO_A2": "RU",
-        "wiki_url": "https://he.wikipedia.org/wiki/%D7%A1%D7%91%D7%A1%D7%98%D7%95%D7%A4%D7%95%D7%9C",
-        "population": 485386,
-        "poi_category": "city"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           49.65,
           58.6
         ]
@@ -58342,23 +58325,6 @@
         "ISO_A2": "RU",
         "wiki_url": "https://he.wikipedia.org/wiki/%D7%95%D7%9C%D7%93%D7%99%D7%9E%D7%99%D7%A8",
         "population": 341579,
-        "poi_category": "city"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          34.100039,
-          44.948376
-        ]
-      },
-      "properties": {
-        "name": "סימפרופול",
-        "ISO_A2": "RU",
-        "wiki_url": "https://he.wikipedia.org/wiki/%D7%A1%D7%99%D7%9E%D7%A4%D7%A8%D7%95%D7%A4%D7%95%D7%9C",
-        "population": 335009,
         "poi_category": "city"
       }
     },
@@ -58928,23 +58894,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          36.468055555,
-          45.338611111
-        ]
-      },
-      "properties": {
-        "name": "קרץ'",
-        "ISO_A2": "RU",
-        "wiki_url": "https://he.wikipedia.org/wiki/%D7%A7%D7%A8%D7%A5%27",
-        "population": 151103,
-        "poi_category": "city"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           40.083333333,
           44.6
         ]
@@ -59115,23 +59064,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          33.358333333,
-          45.2
-        ]
-      },
-      "properties": {
-        "name": "יבפטוריה",
-        "ISO_A2": "RU",
-        "wiki_url": "https://he.wikipedia.org/wiki/%D7%99%D7%91%D7%A4%D7%98%D7%95%D7%A8%D7%99%D7%94",
-        "population": 105549,
-        "poi_category": "city"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           44.266666666,
           46.316666666
         ]
@@ -59226,23 +59158,6 @@
         "ISO_A2": "RU",
         "wiki_url": "https://he.wikipedia.org/wiki/%D7%90%D7%96%D7%95%D7%91_(%D7%A2%D7%99%D7%A8)",
         "population": 79872,
-        "poi_category": "city"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          34.155277777,
-          44.499444444
-        ]
-      },
-      "properties": {
-        "name": "יאלטה",
-        "ISO_A2": "RU",
-        "wiki_url": "https://he.wikipedia.org/wiki/%D7%99%D7%90%D7%9C%D7%98%D7%94",
-        "population": 72013,
         "poi_category": "city"
       }
     },
